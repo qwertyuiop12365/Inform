@@ -1,0 +1,38 @@
+numbers = [5, 3, 8, 1, 9, 2, 7, 4, 6]
+max = numbers[0]
+min = numbers[0]
+all = 0
+for n in numbers:
+    if n > max:
+        max = n
+    if n < min:
+        min = n
+    all += n
+print(max, min, "|", all, "|", sorted(numbers, reverse=True))  
+
+
+def remove_duplicates(lst):
+    result = []
+    for x in lst:
+        if x not in result:
+            result.append(x)
+    return result
+print(remove_duplicates([1, 2, 2, 3, 1, 4])) 
+
+
+def flatten(matrix):
+    result = []
+    for line in matrix:
+        for x in line:
+            result.append(x)
+    return result
+print(flatten([[1, 2], [3, 4], [5, 6]]))
+
+
+
+kva = [x * x for x in range(1, 11)]
+print(kva)
+
+words = ["кот", "питон", "код", "программа", "list"]
+looong = [w for w in words if len(w) > 4]
+print(looong)
